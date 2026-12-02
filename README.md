@@ -63,7 +63,6 @@ Prime-Policy/
 │   └── policyResponse.js  # Zod 출력 스키마
 │
 ├── utils/
-│   ├── xmlParser.js       # XML → JSON 변환
 │   ├── response.js        # MCP 응답 헬퍼
 │   └── constants.js       # 지역/분야 코드 상수
 │
